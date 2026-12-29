@@ -1,0 +1,169 @@
+{
+ "title": "quiz_94",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Im Schlafzimmer! Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Bett."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Kommode."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Lampe."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kleiderschrank."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Kissen."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Decke."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Wecker."
+  }
+ ],
+ "meta": {
+  "theme": "Schlafzimmer",
+  "items": [
+   [
+    "cut/x05_1",
+    [
+     "das Bett",
+     "der Sessel",
+     "das Sofa"
+    ],
+    0
+   ],
+   [
+    "cut/x05_2",
+    [
+     "die Kommode",
+     "der Schrank",
+     "das Regal"
+    ],
+    0
+   ],
+   [
+    "cut/x05_3",
+    [
+     "das Licht",
+     "die Lampe",
+     "die Kerze"
+    ],
+    1
+   ],
+   [
+    "cut/x05_4",
+    [
+     "der Kleiderschrank",
+     "die Kommode",
+     "die Tür"
+    ],
+    0
+   ],
+   [
+    "cut/x05_5",
+    [
+     "die Matratze",
+     "die Decke",
+     "das Kissen"
+    ],
+    2
+   ],
+   [
+    "cut/x05_6",
+    [
+     "das Handtuch",
+     "das Kissen",
+     "die Decke"
+    ],
+    2
+   ],
+   [
+    "cut/x05_7",
+    [
+     "das Handy",
+     "der Wecker",
+     "die Uhr"
+    ],
+    1
+   ]
+  ]
+ }
+}

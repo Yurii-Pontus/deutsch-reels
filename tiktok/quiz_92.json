@@ -1,0 +1,169 @@
+{
+ "title": "quiz_92",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "In der Küche! Sieben Dinge. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kühlschrank."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Herd."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Wasserkocher."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Teller."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Tasse."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Pfanne."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Toaster."
+  }
+ ],
+ "meta": {
+  "theme": "Küche",
+  "items": [
+   [
+    "cut/x03_1",
+    [
+     "der Schrank",
+     "die Spülmaschine",
+     "der Kühlschrank"
+    ],
+    2
+   ],
+   [
+    "cut/x03_2",
+    [
+     "die Mikrowelle",
+     "der Backofen",
+     "der Herd"
+    ],
+    2
+   ],
+   [
+    "cut/x03_3",
+    [
+     "die Kaffeemaschine",
+     "die Kanne",
+     "der Wasserkocher"
+    ],
+    2
+   ],
+   [
+    "cut/x03_4",
+    [
+     "die Schüssel",
+     "die Tasse",
+     "der Teller"
+    ],
+    2
+   ],
+   [
+    "cut/x03_5",
+    [
+     "das Glas",
+     "der Becher",
+     "die Tasse"
+    ],
+    2
+   ],
+   [
+    "cut/x03_6",
+    [
+     "der Deckel",
+     "der Topf",
+     "die Pfanne"
+    ],
+    2
+   ],
+   [
+    "cut/x03_7",
+    [
+     "die Mikrowelle",
+     "der Toaster",
+     "der Mixer"
+    ],
+    1
+   ]
+  ]
+ }
+}

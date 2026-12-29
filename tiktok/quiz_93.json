@@ -1,0 +1,169 @@
+{
+ "title": "quiz_93",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Schulsachen! Was ist in deiner Schultasche?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Buch."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Bleistift."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Radiergummi."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Lineal."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Rucksack."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Schere."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Globus."
+  }
+ ],
+ "meta": {
+  "theme": "Schule",
+  "items": [
+   [
+    "cut/x04_1",
+    [
+     "das Buch",
+     "der Block",
+     "das Heft"
+    ],
+    0
+   ],
+   [
+    "cut/x04_2",
+    [
+     "der Bleistift",
+     "der Kugelschreiber",
+     "der Buntstift"
+    ],
+    0
+   ],
+   [
+    "cut/x04_3",
+    [
+     "der Radiergummi",
+     "der Spitzer",
+     "der Kleber"
+    ],
+    0
+   ],
+   [
+    "cut/x04_4",
+    [
+     "der Zirkel",
+     "das Geodreieck",
+     "das Lineal"
+    ],
+    2
+   ],
+   [
+    "cut/x04_5",
+    [
+     "der Rucksack",
+     "der Koffer",
+     "die Tasche"
+    ],
+    0
+   ],
+   [
+    "cut/x04_6",
+    [
+     "die Schere",
+     "die Zange",
+     "das Messer"
+    ],
+    0
+   ],
+   [
+    "cut/x04_7",
+    [
+     "die Landkarte",
+     "der Globus",
+     "der Ball"
+    ],
+    1
+   ]
+  ]
+ }
+}

@@ -1,0 +1,169 @@
+{
+ "title": "quiz_91",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Im Badezimmer! Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Badewanne."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Waschbecken."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Toilette."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Spiegel."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Dusche."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Handtuch."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Seife."
+  }
+ ],
+ "meta": {
+  "theme": "Badezimmer",
+  "items": [
+   [
+    "cut/x02_1",
+    [
+     "das Waschbecken",
+     "die Dusche",
+     "die Badewanne"
+    ],
+    2
+   ],
+   [
+    "cut/x02_2",
+    [
+     "das Waschbecken",
+     "die Spüle",
+     "die Badewanne"
+    ],
+    0
+   ],
+   [
+    "cut/x02_3",
+    [
+     "das Waschbecken",
+     "der Eimer",
+     "die Toilette"
+    ],
+    2
+   ],
+   [
+    "cut/x02_4",
+    [
+     "das Fenster",
+     "der Spiegel",
+     "das Bild"
+    ],
+    1
+   ],
+   [
+    "cut/x02_5",
+    [
+     "die Badewanne",
+     "der Schrank",
+     "die Dusche"
+    ],
+    2
+   ],
+   [
+    "cut/x02_6",
+    [
+     "die Decke",
+     "der Teppich",
+     "das Handtuch"
+    ],
+    2
+   ],
+   [
+    "cut/x02_7",
+    [
+     "die Seife",
+     "das Shampoo",
+     "die Zahnpasta"
+    ],
+    0
+   ]
+  ]
+ }
+}

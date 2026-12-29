@@ -1,0 +1,169 @@
+{
+ "title": "quiz_95",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Gemüse! Sieben Sorten. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Karotte."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Tomate."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Gurke."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Kartoffel."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Zwiebel."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Paprika."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Brokkoli."
+  }
+ ],
+ "meta": {
+  "theme": "Gemüse",
+  "items": [
+   [
+    "cut/x06_1",
+    [
+     "die Kartoffel",
+     "der Rettich",
+     "die Karotte"
+    ],
+    2
+   ],
+   [
+    "cut/x06_2",
+    [
+     "die Paprika",
+     "die Tomate",
+     "der Apfel"
+    ],
+    1
+   ],
+   [
+    "cut/x06_3",
+    [
+     "die Paprika",
+     "die Zucchini",
+     "die Gurke"
+    ],
+    2
+   ],
+   [
+    "cut/x06_4",
+    [
+     "die Zwiebel",
+     "die Kartoffel",
+     "die Karotte"
+    ],
+    1
+   ],
+   [
+    "cut/x06_5",
+    [
+     "der Knoblauch",
+     "die Zwiebel",
+     "die Kartoffel"
+    ],
+    1
+   ],
+   [
+    "cut/x06_6",
+    [
+     "die Paprika",
+     "die Tomate",
+     "die Chili"
+    ],
+    0
+   ],
+   [
+    "cut/x06_7",
+    [
+     "der Brokkoli",
+     "der Salat",
+     "der Blumenkohl"
+    ],
+    0
+   ]
+  ]
+ }
+}

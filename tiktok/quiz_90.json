@@ -1,0 +1,169 @@
+{
+ "title": "quiz_90",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Obst! Sieben Früchte. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Apfel."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Banane."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Orange."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Birne."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Pfirsich."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Weintrauben."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Wassermelone."
+  }
+ ],
+ "meta": {
+  "theme": "Obst",
+  "items": [
+   [
+    "cut/x01_1",
+    [
+     "die Birne",
+     "der Pfirsich",
+     "der Apfel"
+    ],
+    2
+   ],
+   [
+    "cut/x01_2",
+    [
+     "die Banane",
+     "die Birne",
+     "die Zitrone"
+    ],
+    0
+   ],
+   [
+    "cut/x01_3",
+    [
+     "die Orange",
+     "die Mandarine",
+     "die Zitrone"
+    ],
+    0
+   ],
+   [
+    "cut/x01_4",
+    [
+     "die Birne",
+     "die Quitte",
+     "der Apfel"
+    ],
+    0
+   ],
+   [
+    "cut/x01_5",
+    [
+     "der Pfirsich",
+     "der Apfel",
+     "die Aprikose"
+    ],
+    0
+   ],
+   [
+    "cut/x01_6",
+    [
+     "die Weintrauben",
+     "die Beeren",
+     "die Kirschen"
+    ],
+    0
+   ],
+   [
+    "cut/x01_7",
+    [
+     "die Honigmelone",
+     "der Kürbis",
+     "die Wassermelone"
+    ],
+    2
+   ]
+  ]
+ }
+}
