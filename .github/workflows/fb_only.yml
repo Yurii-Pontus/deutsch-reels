@@ -1,0 +1,48 @@
+name: fb_only
+
+on:
+  workflow_dispatch:
+    inputs:
+      caption:
+        required: true
+      name:
+        required: true
+      video_url:
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            instagram
+          sparse-checkout-cone-mode: true
+      - name: Publish FB
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POST_NAME: ${{ github.event.inputs.name }}
+        run: python3 scripts/fb_post.py "${{ github.event.inputs.video_url }}" "${{ github.event.inputs.caption }}" 2>&1 | sed -E "s/(EAA|IG)[A-Za-z0-9]{20,}/***/g"
+      - name: Save log
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f /tmp/fb_row.csv ] || exit 1
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -f instagram/fb_posts.csv ] || echo "name,type,video_id,timestamp_utc,permalink" > instagram/fb_posts.csv
+            cat /tmp/fb_row.csv >> instagram/fb_posts.csv
+            git add instagram/fb_posts.csv
+            git commit -qm "FB: posted ${{ github.event.inputs.name }} [skip ci]"
+            git push -q origin HEAD:main && break
+            sleep 5
+          done
