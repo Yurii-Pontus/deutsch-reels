@@ -1,0 +1,80 @@
+{
+ "title": "r2_18",
+ "meta": {
+  "tag": "NACHRICHTEN",
+  "q": "Was sollen die Bewohner tun?",
+  "o": [
+   "Die Kinder zu Hause lassen.",
+   "Die Stadtwerke anrufen.",
+   "Die Computer vorher ausschalten."
+  ],
+  "c": 2,
+  "parts": [
+   "Und nun eine Meldung aus der Region: Im Stadtteil Nord gibt es morgen zwischen neun und zwölf Uhr keinen Strom.",
+   "Der Grund sind Arbeiten an einer Leitung. Die Schulen und Kindergärten bleiben aber geöffnet.",
+   "Die Stadtwerke bitten alle Bewohner, ihre Computer vorher auszuschalten."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Was sollen die Bewohner tun? A: Die Kinder zu Hause lassen. B: Die Stadtwerke anrufen. C: Die Computer vorher ausschalten."
+  },
+  {
+   "id": "d01_r",
+   "role": "R2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Und nun eine Meldung aus der Region: Im Stadtteil Nord gibt es morgen zwischen neun und zwölf Uhr keinen Strom."
+  },
+  {
+   "id": "d02_r",
+   "role": "R2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Der Grund sind Arbeiten an einer Leitung. Die Schulen und Kindergärten bleiben aber geöffnet."
+  },
+  {
+   "id": "d03_r",
+   "role": "R2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Die Stadtwerke bitten alle Bewohner, ihre Computer vorher auszuschalten."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: C. Die Computer vorher ausschalten."
+  }
+ ]
+}

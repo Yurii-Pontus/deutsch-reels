@@ -1,0 +1,80 @@
+{
+ "title": "r2_14",
+ "meta": {
+  "tag": "INFO",
+  "q": "Was ist neu in der Bibliothek?",
+  "o": [
+   "Sie ist am Samstag geöffnet.",
+   "Sie ist am Freitag geschlossen.",
+   "Sie öffnet am Montag früher."
+  ],
+  "c": 0,
+  "parts": [
+   "Eine Nachricht aus der Stadtbibliothek: Ab nächster Woche hat die Bibliothek neue Öffnungszeiten.",
+   "Montags bleibt sie geschlossen. Dafür ist sie jetzt auch am Samstag geöffnet, von zehn bis sechzehn Uhr.",
+   "Von Dienstag bis Freitag ändert sich nichts."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Was ist neu in der Bibliothek? A: Sie ist am Samstag geöffnet. B: Sie ist am Freitag geschlossen. C: Sie öffnet am Montag früher."
+  },
+  {
+   "id": "d01_r",
+   "role": "M6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Eine Nachricht aus der Stadtbibliothek: Ab nächster Woche hat die Bibliothek neue Öffnungszeiten."
+  },
+  {
+   "id": "d02_r",
+   "role": "M6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Montags bleibt sie geschlossen. Dafür ist sie jetzt auch am Samstag geöffnet, von zehn bis sechzehn Uhr."
+  },
+  {
+   "id": "d03_r",
+   "role": "M6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Von Dienstag bis Freitag ändert sich nichts."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: A. Sie ist am Samstag geöffnet."
+  }
+ ]
+}

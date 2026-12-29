@@ -1,0 +1,80 @@
+{
+ "title": "r2_15",
+ "meta": {
+  "tag": "FLUGHAFEN",
+  "q": "Wohin sollen die Passagiere gehen?",
+  "o": [
+   "Zu Gate zwölf.",
+   "Zum Informationsschalter in Rom.",
+   "Zu Gate achtzehn."
+  ],
+  "c": 2,
+  "parts": [
+   "Achtung, eine Durchsage für die Passagiere des Fluges nach Rom: Ihr Flug hat leider eine Stunde Verspätung.",
+   "Das Boarding beginnt jetzt um sechzehn Uhr dreißig, nicht um fünfzehn Uhr dreißig. Bitte gehen Sie nicht zu Gate zwölf, sondern zu Gate achtzehn.",
+   "Für die Wartezeit bekommen Sie am Informationsschalter einen Gutschein für ein Getränk."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Wohin sollen die Passagiere gehen? A: Zu Gate zwölf. B: Zum Informationsschalter in Rom. C: Zu Gate achtzehn."
+  },
+  {
+   "id": "d01_r",
+   "role": "F2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Achtung, eine Durchsage für die Passagiere des Fluges nach Rom: Ihr Flug hat leider eine Stunde Verspätung."
+  },
+  {
+   "id": "d02_r",
+   "role": "F2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Das Boarding beginnt jetzt um sechzehn Uhr dreißig, nicht um fünfzehn Uhr dreißig. Bitte gehen Sie nicht zu Gate zwölf, sondern zu Gate achtzehn."
+  },
+  {
+   "id": "d03_r",
+   "role": "F2",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Für die Wartezeit bekommen Sie am Informationsschalter einen Gutschein für ein Getränk."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: C. Zu Gate achtzehn."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "r2_13",
+ "meta": {
+  "tag": "WERBUNG",
+  "q": "Wie viel kostet das Training im Januar?",
+  "o": [
+   "Neunzehn Euro.",
+   "Neununddreißig Euro.",
+   "Nichts."
+  ],
+  "c": 0,
+  "parts": [
+   "Neues Jahr, neues Ich! Im Fitnessstudio FitPlus trainieren Sie im Januar den ganzen Monat für nur neunzehn Euro.",
+   "Normalerweise kostet ein Monat neununddreißig Euro. Ein Probetraining ist immer kostenlos.",
+   "Melden Sie sich einfach online an oder kommen Sie direkt vorbei."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Wie viel kostet das Training im Januar? A: Neunzehn Euro. B: Neununddreißig Euro. C: Nichts."
+  },
+  {
+   "id": "d01_r",
+   "role": "F5",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Neues Jahr, neues Ich! Im Fitnessstudio FitPlus trainieren Sie im Januar den ganzen Monat für nur neunzehn Euro."
+  },
+  {
+   "id": "d02_r",
+   "role": "F5",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Normalerweise kostet ein Monat neununddreißig Euro. Ein Probetraining ist immer kostenlos."
+  },
+  {
+   "id": "d03_r",
+   "role": "F5",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Melden Sie sich einfach online an oder kommen Sie direkt vorbei."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: A. Neunzehn Euro."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "r2_17",
+ "meta": {
+  "tag": "KURSE",
+  "q": "Für welchen Kurs gibt es noch Plätze?",
+  "o": [
+   "Für den Kurs am Vormittag.",
+   "Für den Abendkurs.",
+   "Für den Online-Kurs im Februar."
+  ],
+  "c": 1,
+  "parts": [
+   "Die Volkshochschule bietet ab Februar neue Deutschkurse an.",
+   "Die Kurse am Vormittag sind leider schon voll. Für die Abendkurse gibt es aber noch freie Plätze.",
+   "Auch der Online-Kurs am Wochenende beginnt erst im März. Anmelden können Sie sich im Büro oder im Internet."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Für welchen Kurs gibt es noch Plätze? A: Für den Kurs am Vormittag. B: Für den Abendkurs. C: Für den Online-Kurs im Februar."
+  },
+  {
+   "id": "d01_r",
+   "role": "M3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Die Volkshochschule bietet ab Februar neue Deutschkurse an."
+  },
+  {
+   "id": "d02_r",
+   "role": "M3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Die Kurse am Vormittag sind leider schon voll. Für die Abendkurse gibt es aber noch freie Plätze."
+  },
+  {
+   "id": "d03_r",
+   "role": "M3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Auch der Online-Kurs am Wochenende beginnt erst im März. Anmelden können Sie sich im Büro oder im Internet."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: B. Für den Abendkurs."
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "title": "r2_19",
+ "meta": {
+  "tag": "FREIZEIT",
+  "q": "Wer muss am Sonntag nichts bezahlen?",
+  "o": [
+   "Kinder unter zwölf Jahren.",
+   "Erwachsene.",
+   "Alle Besucher bis elf Uhr."
+  ],
+  "c": 0,
+  "parts": [
+   "Ein Tipp für Familien: Der Zoo feiert am Sonntag seinen hundertsten Geburtstag!",
+   "Kinder unter zwölf Jahren haben an diesem Tag freien Eintritt. Erwachsene zahlen den halben Preis, also sieben Euro.",
+   "Um elf Uhr können alle Besucher bei der Fütterung der Elefanten zusehen."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Wer muss am Sonntag nichts bezahlen? A: Kinder unter zwölf Jahren. B: Erwachsene. C: Alle Besucher bis elf Uhr."
+  },
+  {
+   "id": "d01_r",
+   "role": "F4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Ein Tipp für Familien: Der Zoo feiert am Sonntag seinen hundertsten Geburtstag!"
+  },
+  {
+   "id": "d02_r",
+   "role": "F4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Kinder unter zwölf Jahren haben an diesem Tag freien Eintritt. Erwachsene zahlen den halben Preis, also sieben Euro."
+  },
+  {
+   "id": "d03_r",
+   "role": "F4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Um elf Uhr können alle Besucher bei der Fütterung der Elefanten zusehen."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: A. Kinder unter zwölf Jahren."
+  }
+ ]
+}

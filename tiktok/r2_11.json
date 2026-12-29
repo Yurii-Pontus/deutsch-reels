@@ -1,0 +1,80 @@
+{
+ "title": "r2_11",
+ "meta": {
+  "tag": "WERBUNG",
+  "q": "Was ist an diesem Wochenende billiger?",
+  "o": [
+   "Betten.",
+   "Schränke.",
+   "Sofas."
+  ],
+  "c": 2,
+  "parts": [
+   "Große Eröffnung im Möbelhaus Wohnwelt an der Hauptstraße! Nur an diesem Wochenende bekommen Sie zwanzig Prozent auf alle Sofas.",
+   "Betten und Schränke sind leider nicht im Angebot. Aber für Kinder gibt es am Samstag ein kleines Geschenk.",
+   "Und das Beste: Die Lieferung nach Hause ist bis Sonntag kostenlos!"
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Was ist an diesem Wochenende billiger? A: Betten. B: Schränke. C: Sofas."
+  },
+  {
+   "id": "d01_r",
+   "role": "M4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Große Eröffnung im Möbelhaus Wohnwelt an der Hauptstraße! Nur an diesem Wochenende bekommen Sie zwanzig Prozent auf alle Sofas."
+  },
+  {
+   "id": "d02_r",
+   "role": "M4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Betten und Schränke sind leider nicht im Angebot. Aber für Kinder gibt es am Samstag ein kleines Geschenk."
+  },
+  {
+   "id": "d03_r",
+   "role": "M4",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Und das Beste: Die Lieferung nach Hause ist bis Sonntag kostenlos!"
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: C. Sofas."
+  }
+ ]
+}

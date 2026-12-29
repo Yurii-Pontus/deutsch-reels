@@ -1,0 +1,80 @@
+{
+ "title": "r2_16",
+ "meta": {
+  "tag": "WERBUNG",
+  "q": "Wann schließt der Supermarkt heute?",
+  "o": [
+   "Um drei Uhr.",
+   "Um achtzehn Uhr.",
+   "Um zwanzig Uhr."
+  ],
+  "c": 1,
+  "parts": [
+   "Liebe Kundinnen und Kunden, heute im Angebot: frische Erdbeeren, das Kilo für nur drei Euro.",
+   "Außerdem bekommen Sie an der Käsetheke jedes zweite Stück Käse gratis.",
+   "Bitte beachten Sie: Unser Markt schließt heute schon um achtzehn Uhr, nicht wie sonst um zwanzig Uhr."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Wann schließt der Supermarkt heute? A: Um drei Uhr. B: Um achtzehn Uhr. C: Um zwanzig Uhr."
+  },
+  {
+   "id": "d01_r",
+   "role": "F3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Liebe Kundinnen und Kunden, heute im Angebot: frische Erdbeeren, das Kilo für nur drei Euro."
+  },
+  {
+   "id": "d02_r",
+   "role": "F3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Außerdem bekommen Sie an der Käsetheke jedes zweite Stück Käse gratis."
+  },
+  {
+   "id": "d03_r",
+   "role": "F3",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Bitte beachten Sie: Unser Markt schließt heute schon um achtzehn Uhr, nicht wie sonst um zwanzig Uhr."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: B. Um achtzehn Uhr."
+  }
+ ]
+}

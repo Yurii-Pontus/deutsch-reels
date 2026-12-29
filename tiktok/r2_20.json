@@ -1,0 +1,80 @@
+{
+ "title": "r2_20",
+ "meta": {
+  "tag": "ANRUFBEANTWORTER",
+  "q": "Zu wem sollen Patienten in dringenden Fällen gehen?",
+  "o": [
+   "Zu Doktor Schneider.",
+   "Zu Doktor Weber.",
+   "Zur Apotheke am Bahnhof."
+  ],
+  "c": 1,
+  "parts": [
+   "Guten Tag, hier ist die Praxis Doktor Schneider. Unsere Praxis ist vom zweiten bis zum neunten Januar geschlossen.",
+   "In dringenden Fällen wenden Sie sich bitte an Doktor Weber in der Bahnhofstraße.",
+   "Rezepte können Sie ab dem zehnten Januar wieder bei uns abholen."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Zu wem sollen Patienten in dringenden Fällen gehen? A: Zu Doktor Schneider. B: Zu Doktor Weber. C: Zur Apotheke am Bahnhof."
+  },
+  {
+   "id": "d01_r",
+   "role": "F6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Guten Tag, hier ist die Praxis Doktor Schneider. Unsere Praxis ist vom zweiten bis zum neunten Januar geschlossen."
+  },
+  {
+   "id": "d02_r",
+   "role": "F6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "In dringenden Fällen wenden Sie sich bitte an Doktor Weber in der Bahnhofstraße."
+  },
+  {
+   "id": "d03_r",
+   "role": "F6",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Rezepte können Sie ab dem zehnten Januar wieder bei uns abholen."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: B. Zu Doktor Weber."
+  }
+ ]
+}

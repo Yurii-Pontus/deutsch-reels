@@ -1,0 +1,80 @@
+{
+ "title": "r2_12",
+ "meta": {
+  "tag": "DURCHSAGE",
+  "q": "Von welchem Gleis fährt der Zug nach München?",
+  "o": [
+   "Von Gleis vier.",
+   "Von Gleis sieben.",
+   "Von Gleis neun."
+  ],
+  "c": 1,
+  "parts": [
+   "Eine Information für alle Reisenden: Der Intercity nach München fährt heute nicht von Gleis vier.",
+   "Er fährt heute von Gleis sieben ab. Die Abfahrt ist wie geplant um vierzehn Uhr zehn.",
+   "Der Regionalzug nach Augsburg fährt wie immer von Gleis neun."
+  ]
+ },
+ "lines": [
+  {
+   "id": "2_tasks",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Von welchem Gleis fährt der Zug nach München? A: Von Gleis vier. B: Von Gleis sieben. C: Von Gleis neun."
+  },
+  {
+   "id": "d01_r",
+   "role": "R",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Eine Information für alle Reisenden: Der Intercity nach München fährt heute nicht von Gleis vier."
+  },
+  {
+   "id": "d02_r",
+   "role": "R",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Er fährt heute von Gleis sieben ab. Die Abfahrt ist wie geplant um vierzehn Uhr zehn."
+  },
+  {
+   "id": "d03_r",
+   "role": "R",
+   "settings": {
+    "stability": 0.55,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.8
+   },
+   "text": "Der Regionalzug nach Augsburg fährt wie immer von Gleis neun."
+  },
+  {
+   "id": "5_answer",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.92
+   },
+   "text": "Die Lösung: B. Von Gleis sieben."
+  }
+ ]
+}
