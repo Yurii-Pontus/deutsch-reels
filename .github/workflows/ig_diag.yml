@@ -7,10 +7,16 @@ jobs:
       - name: Check token scope (no secrets printed)
         env:
           T: ${{ secrets.INSTAGRAM_TOKEN }}
+          F: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
           python3 - <<'PY'
           import os, json, urllib.request
           T=os.environ['T']; A='https://graph.facebook.com/v27.0/'
+          F=os.environ.get('F','')
+          def gf(p):
+              try: return json.loads(urllib.request.urlopen(A+p+('&' if '?' in p else '?')+'access_token='+F,timeout=60).read())
+              except urllib.error.HTTPError as e: return json.loads(e.read())
+          print('FBME', gf('me?fields=id,name')); _d=gf('debug_token?input_token='+F).get('data',{}); print('FBTOK type', _d.get('type'), 'expires', _d.get('expires_at'), 'valid', _d.get('is_valid'), 'len', len(F))
           if T.startswith('IG'):
               A='https://graph.instagram.com/v23.0/'
               r=json.loads(urllib.request.urlopen(A+'me?fields=user_id,username,account_type&access_token='+T,timeout=60).read()); print('IGLOGIN', r)

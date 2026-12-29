@@ -1,6 +1,6 @@
 """Publish a vertical video to the Facebook Page as a Reel (fallback: regular video).
 Usage: fb_post.py <video_url> <caption_txt> ; env FB_PAGE_TOKEN, POST_NAME"""
-import os, sys, json, time, urllib.request, urllib.parse, urllib.error
+import sys, os, sys, json, time, urllib.request, urllib.parse, urllib.error
 T = os.environ["FB_PAGE_TOKEN"].strip()
 API = "https://graph.facebook.com/v27.0"
 url, cap_path = sys.argv[1], sys.argv[2]
@@ -18,7 +18,10 @@ def req(u, data=None, headers=None, method=None):
         try: return {"error": json.loads(txt).get("error", {})}
         except Exception: return {"error": {"message": txt[:300]}}
 
-page = req(f"{API}/me?fields=id&access_token={T}")["id"]
+_me = req(f"{API}/me?fields=id,name&access_token={T}")
+if "id" not in _me:
+    print("FB token problem:", (_me.get("error") or {}).get("message", "")[:200]); sys.exit(1)
+page = _me["id"]; print("fb page:", _me.get("name"), page)
 
 def reel():
     s = req(f"{API}/{page}/video_reels", {"upload_phase": "start", "access_token": T})
