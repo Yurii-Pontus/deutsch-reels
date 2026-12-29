@@ -1,0 +1,24 @@
+name: ig_diag
+on: workflow_dispatch
+jobs:
+  diag:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check token scope (no secrets printed)
+        env:
+          T: ${{ secrets.INSTAGRAM_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, urllib.request
+          T=os.environ['T']; A='https://graph.facebook.com/v27.0/'
+          def g(p):
+              try: return json.loads(urllib.request.urlopen(A+p+('&' if '?' in p else '?')+'access_token='+T,timeout=60).read())
+              except urllib.error.HTTPError as e: return json.loads(e.read())
+          r=g('me/accounts?fields=name,id,instagram_business_account{id,username}')
+          for p in r.get('data',[]): print('PAGE', p.get('name'), p.get('id'), '-> IG', p.get('instagram_business_account'))
+          if 'error' in r: print('ERR accounts', r['error'].get('message'))
+          print('IG', g('17841433955870155?fields=username,name'))
+          print('LIMIT', g('17841433955870155/content_publishing_limit?fields=config,quota_usage'))
+          d=g('debug_token?input_token='+T)
+          dd=d.get('data',{}); print('SCOPES', dd.get('scopes')); print('GRANULAR', [(s.get('scope'), s.get('target_ids')) for s in dd.get('granular_scopes',[])]); print('EXPIRES', dd.get('expires_at'), 'VALID', dd.get('is_valid'))
+          PY
