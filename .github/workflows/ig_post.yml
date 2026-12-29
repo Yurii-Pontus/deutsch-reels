@@ -1,0 +1,72 @@
+name: ig_post
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Путь к mp4 в репозитории"
+        required: true
+      caption:
+        description: "Путь к txt с подписью"
+        required: true
+      name:
+        description: "Имя видео для журнала"
+        required: false
+        default: ""
+      video_url:
+        description: "Публичная ссылка на видео (если есть)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ig-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            instagram
+            tiktok
+          sparse-checkout-cone-mode: true
+      - name: Publish Reel
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          VIDEO_URL: ${{ github.event.inputs.video_url }}
+          POST_NAME: ${{ github.event.inputs.name }}
+        run: python3 scripts/ig_post.py "${{ github.event.inputs.video }}" "${{ github.event.inputs.caption }}"
+      - name: Publish to Facebook Page
+        id: fb
+        if: success() && github.event.inputs.video_url != '' && vars.FB_ENABLED != 'false'
+        continue-on-error: true
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          POST_NAME: ${{ github.event.inputs.name }}
+        run: python3 scripts/fb_post.py "${{ github.event.inputs.video_url }}" "${{ github.event.inputs.caption }}" 2>&1 | sed "s/EAA[A-Za-z0-9]*/***/g"
+      - name: Save post log
+        if: success() && github.event.inputs.name != ''
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          [ -f /tmp/ig_row.csv ] || exit 0
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            [ -f instagram/posts.csv ] || echo "name,type,media_id,timestamp_utc,permalink" > instagram/posts.csv
+            cat /tmp/ig_row.csv >> instagram/posts.csv
+            git add instagram/posts.csv
+            if [ -f /tmp/fb_row.csv ]; then
+              [ -f instagram/fb_posts.csv ] || echo "name,type,video_id,timestamp_utc,permalink" > instagram/fb_posts.csv
+              cat /tmp/fb_row.csv >> instagram/fb_posts.csv
+              git add instagram/fb_posts.csv
+            fi
+            git commit -qm "Instagram: posted ${{ github.event.inputs.name }} [skip ci]"
+            git push -q origin HEAD:main && break
+            sleep $((RANDOM % 7 + 3))
+          done

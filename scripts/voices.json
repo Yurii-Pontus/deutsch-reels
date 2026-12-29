@@ -1,0 +1,124 @@
+{
+  "_comment": "Какой голос ElevenLabs отвечает за какую роль. Чтобы сменить голос, замените id и запустите сборку — изменённые фразы переозвучатся сами.",
+  "reserve_characters": 25000,
+  "_reserve_comment": "Сколько символов подписки НЕ тратить (резерв для видео TikTok). Декабрь 2026: с разрешения озвучиваем новые Hören A1–B1 (~22,5 тыс.) и словарь B2 (~5,4 тыс.), остальное бережём.",
+  "max_characters_per_build": 0,
+  "_max_comment": "Сколько символов можно потратить за одну сборку. Hören 3 озвучен (декабрь 2026, ~26,8 тыс.). Сейчас 0 — без разрешения не тратить.",
+  "model_id": "eleven_multilingual_v2",
+  "output_format": "mp3_44100_64",
+  "voice_settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.15,
+    "use_speaker_boost": true,
+    "speed": 0.92
+  },
+  "roles": {
+    "W": {
+      "name": "Matilda",
+      "id": "XrExE9yKIg1WjnnlVkGX",
+      "about": "Главный голос приложения: тёплый, приятный женский. Уроки, слова, примеры, образцы ответов."
+    },
+    "F": {
+      "name": "Matilda",
+      "id": "XrExE9yKIg1WjnnlVkGX",
+      "about": "Женщина в диалогах"
+    },
+    "F2": {
+      "name": "Sarah",
+      "id": "EXAVITQu4vr4xnSDxMaL",
+      "about": "Вторая женщина, если в диалоге говорят две женщины"
+    },
+    "M": {
+      "name": "George",
+      "id": "JBFqnCBsd6RMkjVDRZzb",
+      "about": "Мужчина в диалогах: тёплый, спокойный"
+    },
+    "M2": {
+      "name": "Liam",
+      "id": "TX3LPaxmHKxFdv7VOQHJ",
+      "about": "Второй мужчина, помоложе"
+    },
+    "": {
+      "name": "Daniel",
+      "id": "onwK4e9ZLuTAKqWW03F9",
+      "about": "Диктор: объявления на вокзале, радио, прогноз погоды"
+    },
+    "F3": {
+      "name": "Lily",
+      "id": "pFZP5JQG7iQjIQuC4Bku",
+      "about": "Женщина (Hören): мягкий, бархатный"
+    },
+    "F4": {
+      "name": "Laura",
+      "id": "FGY2WhTYpPnrIDTdsKH5",
+      "about": "Молодая женщина (Hören)"
+    },
+    "F5": {
+      "name": "Jessica",
+      "id": "cgSgspJ2msm6clMCkdW9",
+      "about": "Женщина (Hören): живой, тёплый"
+    },
+    "F6": {
+      "name": "Alice",
+      "id": "Xb7hH8MSUJpSbSDYk0k2",
+      "about": "Женщина (Hören): уверенный, деловой"
+    },
+    "M3": {
+      "name": "Brian",
+      "id": "nPczCjzI2devNBz1zQrb",
+      "about": "Мужчина (Hören): низкий, спокойный"
+    },
+    "M4": {
+      "name": "Will",
+      "id": "bIHbv24MWmeRgasZH58o",
+      "about": "Молодой мужчина (Hören)"
+    },
+    "M5": {
+      "name": "Bill",
+      "id": "pqHfZKP75CvOlQylNhV4",
+      "about": "Мужчина постарше (Hören)"
+    },
+    "M6": {
+      "name": "Roger",
+      "id": "CwhRBWXzGAHq8TQ4Fs17",
+      "about": "Мужчина (Hören): уверенный"
+    },
+    "R": {
+      "name": "Alice",
+      "id": "Xb7hH8MSUJpSbSDYk0k2",
+      "about": "Ведущая радио / объявления"
+    },
+    "R2": {
+      "name": "Brian",
+      "id": "nPczCjzI2devNBz1zQrb",
+      "about": "Ведущий радио / объявления"
+    }
+  },
+  "unknown_budget_per_build": 0,
+  "_unknown_budget_comment": "Сколько символов можно тратить за сборку, если ключ не может прочитать остаток подписки (нет права user_read). 0 — не озвучивать вслепую.",
+  "hoeren_settings": {
+    "_comment": "Живые, выразительные голоса для Hören; скорость по уровню экзамена.",
+    "a1": {
+      "stability": 0.32,
+      "similarity_boost": 0.8,
+      "style": 0.5,
+      "use_speaker_boost": true,
+      "speed": 0.94
+    },
+    "a2": {
+      "stability": 0.3,
+      "similarity_boost": 0.8,
+      "style": 0.55,
+      "use_speaker_boost": true,
+      "speed": 1.0
+    },
+    "b1": {
+      "stability": 0.28,
+      "similarity_boost": 0.8,
+      "style": 0.6,
+      "use_speaker_boost": true,
+      "speed": 1.06
+    }
+  }
+}
