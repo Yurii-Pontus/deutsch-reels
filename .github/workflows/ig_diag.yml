@@ -11,6 +11,11 @@ jobs:
           python3 - <<'PY'
           import os, json, urllib.request
           T=os.environ['T']; A='https://graph.facebook.com/v27.0/'
+          if T.startswith('IG'):
+              A='https://graph.instagram.com/v23.0/'
+              r=json.loads(urllib.request.urlopen(A+'me?fields=user_id,username,account_type&access_token='+T,timeout=60).read()); print('IGLOGIN', r)
+              print('LIMIT', json.loads(urllib.request.urlopen(A+str(r['user_id'])+'/content_publishing_limit?fields=quota_usage,config&access_token='+T,timeout=60).read()))
+              raise SystemExit
           def g(p):
               try: return json.loads(urllib.request.urlopen(A+p+('&' if '?' in p else '?')+'access_token='+T,timeout=60).read())
               except urllib.error.HTTPError as e: return json.loads(e.read())

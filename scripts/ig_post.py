@@ -7,6 +7,15 @@ TOK = os.environ["INSTAGRAM_TOKEN"].strip()
 IG = os.environ.get("IG_ID", "17841433955870155")
 VER = os.environ.get("GRAPH_VER", "v27.0")
 API = f"https://graph.facebook.com/{VER}"
+if TOK.startswith("IG"):  # токен «вход через Instagram» → другой адрес API и свой ID аккаунта
+    API = "https://graph.instagram.com/v23.0"
+    try:
+        with urllib.request.urlopen(f"{API}/me?fields=user_id,username&access_token={TOK}", timeout=60) as _r:
+            _me = json.loads(_r.read().decode())
+        IG = str(_me.get("user_id") or _me.get("id") or IG)
+        print("instagram login:", _me.get("username"), IG)
+    except Exception as _e:
+        print("instagram login check failed:", str(_e)[:200])
 video, cap_file = sys.argv[1], sys.argv[2]
 caption = open(cap_file, encoding="utf-8").read().strip()
 size = os.path.getsize(video)
