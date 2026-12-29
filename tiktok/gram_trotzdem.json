@@ -1,0 +1,365 @@
+{
+ "title": "gram_trotzdem",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "trotzdem. Satzstellung, die Verb-Position."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Regel: Nach trotzdem, und ähnlich nach dennoch, ansonsten, außerdem und daher, steht das konjugierte Verb sofort an zweiter Stelle."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Richtig: Ich bin müde, trotzdem gehe ich spazieren."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Falsch: Ich bin müde, trotzdem ich gehe spazieren."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "trotzdem."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Es regnet, trotzdem gehe ich in den Park."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "dennoch."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich habe viel zu tun, dennoch mache ich heute Sport."
+  },
+  {
+   "id": "s08",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "außerdem."
+  },
+  {
+   "id": "s09",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich lerne Deutsch, außerdem besuche ich einen Kurs."
+  },
+  {
+   "id": "s10",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "ansonsten."
+  },
+  {
+   "id": "s11",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Es ist schon spät, ansonsten verpassen wir den Zug."
+  },
+  {
+   "id": "s12",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "daher."
+  },
+  {
+   "id": "s13",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich bin krank, daher bleibe ich heute zu Hause."
+  },
+  {
+   "id": "s14",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "trotzdem."
+  },
+  {
+   "id": "s15",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Er hat wenig Geld, trotzdem kauft er sich ein neues Handy."
+  },
+  {
+   "id": "s16",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "dennoch."
+  },
+  {
+   "id": "s17",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Prüfung war schwer, dennoch bestehe ich sie."
+  },
+  {
+   "id": "s18",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "außerdem."
+  },
+  {
+   "id": "s19",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich habe keine Zeit, außerdem muss ich noch einkaufen."
+  },
+  {
+   "id": "s20",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "trotzdem."
+  },
+  {
+   "id": "s21",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Es ist kalt, trotzdem fahre ich mit dem Fahrrad."
+  },
+  {
+   "id": "s22",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "daher."
+  },
+  {
+   "id": "s23",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Sie arbeitet viel, daher hat sie wenig Freizeit."
+  },
+  {
+   "id": "s24",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "ansonsten."
+  },
+  {
+   "id": "s25",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Wir gehen jetzt, ansonsten kommen wir zu spät."
+  },
+  {
+   "id": "s26",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "dennoch."
+  },
+  {
+   "id": "s27",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Er ist müde, dennoch macht er seine Hausaufgaben."
+  },
+  {
+   "id": "s28",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Merke: Nach trotzdem, dennoch, außerdem, ansonsten und daher steht das Verb direkt danach, auf Position zwei. Der zweite Satz ist ein Hauptsatz."
+  },
+  {
+   "id": "s29",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Speichere diesen Beitrag und lerne die Satzstellung mit trotzdem!"
+  }
+ ]
+}
