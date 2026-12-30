@@ -1,0 +1,527 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "modern romantic German pop ballad duet",
+   "a young woman and a young man singing to each other, call and response",
+   "piano, acoustic guitar, soft strings, gentle percussion",
+   "74 BPM, warm, tender, cinematic, heartfelt",
+   "German lyrics only"
+  ],
+  "negative_global_styles": [
+   "choir",
+   "rap",
+   "English lyrics",
+   "shouting",
+   "heavy drums",
+   "electronic dance",
+   "autotune"
+  ],
+  "sections": [
+   {
+    "section_name": "Intro",
+    "positive_local_styles": [
+     "soft romantic piano and acoustic guitar intro"
+    ],
+    "negative_local_styles": [
+     "vocals"
+    ],
+    "duration_ms": 4000,
+    "lines": []
+   },
+   {
+    "section_name": "Strophe 1 1 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich lache..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 2 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann lache ich mit dir."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 3 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich weine..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 4 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann bleibe ich bei dir."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 5 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich friere..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 6 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann wärme ich dich."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 7 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich falle..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 8 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann fange ich dich."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 9 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich Angst habe..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 10 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann halte ich deine Hand."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 11 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich mich verirre..."
+    ]
+   },
+   {
+    "section_name": "Strophe 1 12 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann zeige ich dir den Weg."
+    ]
+   },
+   {
+    "section_name": "Refrain",
+    "positive_local_styles": [
+     "romantic duet, male and female voices singing together in beautiful harmony",
+     "fuller arrangement, strings swell, memorable chorus melody"
+    ],
+    "negative_local_styles": [
+     "shouting"
+    ],
+    "duration_ms": 17000,
+    "lines": [
+     "Du bist mein Glück, du bist mein Licht.",
+     "Ich brauche dich, vergiss das nicht.",
+     "Was morgen kommt, das wissen wir nicht.",
+     "Doch heute gibt es nur du und ich."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 1 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich träume..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 2 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann träume ich mit dir."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 3 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich dich brauche..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 4 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann bin ich für dich da."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 5 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich müde bin..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 6 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann ruh dich bei mir aus."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 7 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich nach Hause komme..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 8 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann warte ich auf dich."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 9 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich traurig bin..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 10 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann gebe ich dir Mut."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 11 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Wenn ich an uns denke..."
+    ]
+   },
+   {
+    "section_name": "Strophe 2 12 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4200,
+    "lines": [
+     "Dann wird alles gut."
+    ]
+   },
+   {
+    "section_name": "Finale 1 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Und warum ist das so?"
+    ]
+   },
+   {
+    "section_name": "Finale 2 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Weil ich dich liebe."
+    ]
+   },
+   {
+    "section_name": "Finale 3 Er",
+    "positive_local_styles": [
+     "warm gentle tender young male solo vocal, soft baritone, emotional, clear German pronunciation",
+     "only the male singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "female vocals",
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Und warum bleibst du bei mir?"
+    ]
+   },
+   {
+    "section_name": "Finale 4 Sie",
+    "positive_local_styles": [
+     "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
+     "only the female singer sings this line",
+     "piano, acoustic guitar, soft strings"
+    ],
+    "negative_local_styles": [
+     "male vocals",
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Weil ich dich liebe."
+    ]
+   },
+   {
+    "section_name": "Schluss zusammen",
+    "positive_local_styles": [
+     "romantic duet, male and female voices singing together in beautiful harmony",
+     "fuller arrangement, strings swell, memorable chorus melody",
+     "emotional climax then gentle ending"
+    ],
+    "negative_local_styles": [
+     "shouting"
+    ],
+    "duration_ms": 19000,
+    "lines": [
+     "Hand in Hand, Schritt für Schritt.",
+     "Wohin du gehst, da gehe ich mit.",
+     "Nur du und ich, für alle Zeit.",
+     "Zusammen gehen wir durch Freud und Leid."
+    ]
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "soft piano fading out"
+    ],
+    "negative_local_styles": [
+     "vocals"
+    ],
+    "duration_ms": 4000,
+    "lines": []
+   }
+  ]
+ }
+}
