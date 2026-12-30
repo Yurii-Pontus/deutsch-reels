@@ -1,0 +1,167 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "happy upbeat German pop song for learners, acoustic guitar, piano, bass, light drums and claps, bouncy, full arrangement",
+   "112 BPM",
+   "solo female vocal only",
+   "German lyrics only",
+   "real singing with a catchy memorable melody, legato, smooth continuous flow, no pauses between lines",
+   "music plays continuously under the vocals"
+  ],
+  "negative_global_styles": [
+   "male vocals",
+   "choir",
+   "rap",
+   "spoken word",
+   "chanting",
+   "a cappella",
+   "English lyrics",
+   "autotune",
+   "mumbling",
+   "silence",
+   "stops",
+   "breaks"
+  ],
+  "sections": [
+   {
+    "section_name": "Intro",
+    "positive_local_styles": [
+     "short catchy instrumental intro, full band"
+    ],
+    "negative_local_styles": [
+     "vocals"
+    ],
+    "duration_ms": 3000,
+    "lines": []
+   },
+   {
+    "section_name": "Title",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove",
+     "memorable chorus melody"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 4000,
+    "lines": [
+     "Dreißig unregelmäßige Verben, los!"
+    ]
+   },
+   {
+    "section_name": "Verse 1",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "anfangen, angefangen, aufstehen, aufgestanden!",
+     "anrufen, angerufen, ankommen, angekommen!",
+     "einsteigen, eingestiegen, aussteigen, ausgestiegen!",
+     "umsteigen, umgestiegen, einladen, eingeladen!",
+     "einschlafen, eingeschlafen, aufhalten, aufgehalten!"
+    ]
+   },
+   {
+    "section_name": "Hook 1",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove",
+     "memorable chorus melody"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern nicht vergessen, sing mit mir!"
+    ]
+   },
+   {
+    "section_name": "Verse 2",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "mitbringen, mitgebracht, mitnehmen, mitgenommen!",
+     "abfahren, abgefahren, aufgeben, aufgegeben!",
+     "abnehmen, abgenommen, zunehmen, zugenommen!",
+     "bekommen, bekommen, gefallen, gefallen!",
+     "verlassen, verlassen, vermeiden, vermieden!"
+    ]
+   },
+   {
+    "section_name": "Hook 2",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove",
+     "memorable chorus melody"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern und weiter, du schaffst das hier!"
+    ]
+   },
+   {
+    "section_name": "Verse 3",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "verbieten, verboten, versprechen, versprochen!",
+     "verzeihen, verziehen, verschwinden, verschwunden!",
+     "vergleichen, verglichen, genießen, genossen!",
+     "frieren, gefroren, schieben, geschoben!",
+     "schlagen, geschlagen, tun, getan!"
+    ]
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, sung melodically with a catchy tune, very clear German pronunciation",
+     "full band keeps playing, continuous groove",
+     "memorable chorus melody"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "spoken word",
+     "pauses"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern und teilen, lern mit mir!"
+    ]
+   }
+  ]
+ }
+}
