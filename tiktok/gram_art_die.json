@@ -1,0 +1,149 @@
+{
+ "title": "gram_art_die",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die. Der feminine Artikel."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Regel: Der Artikel die steht bei Nomen im femininen Genus, also weiblich."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Typische Endungen, feminin."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung ung: die Lösung."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung heit: die Freiheit."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung keit: die Möglichkeit."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung schaft: die Freundschaft."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung ion: die Information."
+  },
+  {
+   "id": "s08",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung tät: die Universität."
+  },
+  {
+   "id": "s09",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung ik: die Technik."
+  },
+  {
+   "id": "s10",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung ei: die Bäckerei."
+  },
+  {
+   "id": "s11",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Im nächsten Video: der Artikel der! Folge uns, damit du es nicht verpasst!"
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "title": "gram_art_das",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Das. Der neutrale Artikel."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Regel: Der Artikel das steht bei Nomen im neutralen Genus, also sächlich."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Typische Endungen, neutral."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung chen: das Brötchen."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung lein: das Büchlein."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung ment: das Dokument."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung um: das Museum."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung nis: das Ergebnis."
+  },
+  {
+   "id": "s08",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung tum: das Eigentum."
+  },
+  {
+   "id": "s09",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Endung o: das Auto."
+  },
+  {
+   "id": "s10",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Weitere Beispiele mit das: das Haus, das Handy, das Herz, das Wetter, das Essen, das Baby, das Buch, das Fahrrad, das Programm."
+  },
+  {
+   "id": "s11",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Im nächsten Video: der Artikel die! Folge uns, damit du es nicht verpasst!"
+  }
+ ]
+}
