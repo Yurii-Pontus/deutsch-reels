@@ -18,22 +18,12 @@
   ],
   "sections": [
    {
-    "section_name": "Intro",
-    "positive_local_styles": [
-     "soft romantic piano and acoustic guitar intro"
-    ],
-    "negative_local_styles": [
-     "vocals"
-    ],
-    "duration_ms": 4000,
-    "lines": []
-   },
-   {
     "section_name": "Strophe 1 1 Sie",
     "positive_local_styles": [
      "soft warm tender young female solo vocal, intimate and emotional, clear German pronunciation",
      "only the female singer sings this line",
-     "piano, acoustic guitar, soft strings"
+     "piano, acoustic guitar, soft strings",
+     "song starts gently with soft piano under the first line"
     ],
     "negative_local_styles": [
      "male vocals",
@@ -510,17 +500,6 @@
      "Nur du und ich, für alle Zeit.",
      "Zusammen gehen wir durch Freud und Leid."
     ]
-   },
-   {
-    "section_name": "Outro",
-    "positive_local_styles": [
-     "soft piano fading out"
-    ],
-    "negative_local_styles": [
-     "vocals"
-    ],
-    "duration_ms": 4000,
-    "lines": []
    }
   ]
  }
