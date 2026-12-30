@@ -1,0 +1,141 @@
+{
+ "composition_plan": {
+  "positive_global_styles": [
+   "happy upbeat German pop, acoustic guitar, piano, claps, bouncy and fun",
+   "116 BPM",
+   "solo female vocal only",
+   "German lyrics only",
+   "educational sing-along, clear diction, simple catchy melody"
+  ],
+  "negative_global_styles": [
+   "male vocals",
+   "choir",
+   "rap",
+   "English lyrics",
+   "autotune",
+   "heavy drums",
+   "mumbling",
+   "long instrumental intro"
+  ],
+  "sections": [
+   {
+    "section_name": "Title",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately",
+     "vocals start on the very first beat, no instrumental intro"
+    ],
+    "negative_local_styles": [
+     "instrumental intro",
+     "long intro"
+    ],
+    "duration_ms": 3500,
+    "lines": [
+     "Dreißig unregelmäßige Verben, los!"
+    ]
+   },
+   {
+    "section_name": "Verse 1",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "extra words"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "anfangen, angefangen, aufstehen, aufgestanden!",
+     "anrufen, angerufen, ankommen, angekommen!",
+     "einsteigen, eingestiegen, aussteigen, ausgestiegen!",
+     "umsteigen, umgestiegen, einladen, eingeladen!",
+     "einschlafen, eingeschlafen, aufhalten, aufgehalten!"
+    ]
+   },
+   {
+    "section_name": "Hook 1",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately",
+     "catchy hook"
+    ],
+    "negative_local_styles": [
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern nicht vergessen, sing mit mir!"
+    ]
+   },
+   {
+    "section_name": "Verse 2",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "extra words"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "mitbringen, mitgebracht, mitnehmen, mitgenommen!",
+     "abfahren, abgefahren, aufgeben, aufgegeben!",
+     "abnehmen, abgenommen, zunehmen, zugenommen!",
+     "bekommen, bekommen, gefallen, gefallen!",
+     "verlassen, verlassen, vermeiden, vermieden!"
+    ]
+   },
+   {
+    "section_name": "Hook 2",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately",
+     "catchy hook"
+    ],
+    "negative_local_styles": [
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern und weiter, du schaffst das hier!"
+    ]
+   },
+   {
+    "section_name": "Verse 3",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately"
+    ],
+    "negative_local_styles": [
+     "shouting",
+     "extra words"
+    ],
+    "duration_ms": 24000,
+    "lines": [
+     "verbieten, verboten, versprechen, versprochen!",
+     "verzeihen, verziehen, verschwinden, verschwunden!",
+     "vergleichen, verglichen, genießen, genossen!",
+     "frieren, gefroren, schieben, geschoben!",
+     "schlagen, geschlagen, tun, getan!"
+    ]
+   },
+   {
+    "section_name": "Outro",
+    "positive_local_styles": [
+     "bright cheerful young female solo vocal, very clear German pronunciation, every word understandable",
+     "rhythmic sing-along, each word on the beat, singing starts immediately",
+     "happy ending"
+    ],
+    "negative_local_styles": [
+     "shouting"
+    ],
+    "duration_ms": 4500,
+    "lines": [
+     "Speichern und teilen, lern mit mir!"
+    ]
+   }
+  ]
+ }
+}
