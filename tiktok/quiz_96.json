@@ -1,0 +1,169 @@
+{
+ "title": "quiz_96",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Winterzeit! Sieben Dinge. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Gesteck."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Plätzchen."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Schleife."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Tannenzapfen."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Winterstiefel."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Laterne."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Hütte."
+  }
+ ],
+ "meta": {
+  "theme": "Winter",
+  "items": [
+   [
+    "cut/y01_1",
+    [
+     "das Gesteck",
+     "die Vase",
+     "der Kranz"
+    ],
+    0
+   ],
+   [
+    "cut/y01_2",
+    [
+     "die Plätzchen",
+     "der Kuchen",
+     "die Brötchen"
+    ],
+    0
+   ],
+   [
+    "cut/y01_3",
+    [
+     "das Band",
+     "die Blume",
+     "die Schleife"
+    ],
+    2
+   ],
+   [
+    "cut/y01_4",
+    [
+     "der Igel",
+     "der Tannenzapfen",
+     "die Nuss"
+    ],
+    1
+   ],
+   [
+    "cut/y01_5",
+    [
+     "der Hausschuh",
+     "der Winterstiefel",
+     "die Socke"
+    ],
+    1
+   ],
+   [
+    "cut/y01_6",
+    [
+     "die Kerze",
+     "die Lampe",
+     "die Laterne"
+    ],
+    2
+   ],
+   [
+    "cut/y01_7",
+    [
+     "die Hütte",
+     "das Schloss",
+     "die Scheune"
+    ],
+    0
+   ]
+  ]
+ }
+}

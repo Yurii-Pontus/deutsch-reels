@@ -1,0 +1,169 @@
+{
+ "title": "quiz_98",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Winterzauber! Sieben Wörter. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Hütte."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Eisbär."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Stern."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Knallbonbon."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Glocken."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Kerze."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Rakete."
+  }
+ ],
+ "meta": {
+  "theme": "Winterzauber",
+  "items": [
+   [
+    "cut/y03_1",
+    [
+     "das Zelt",
+     "das Hochhaus",
+     "die Hütte"
+    ],
+    2
+   ],
+   [
+    "cut/y03_2",
+    [
+     "der Eisbär",
+     "der Hund",
+     "der Wolf"
+    ],
+    0
+   ],
+   [
+    "cut/y03_3",
+    [
+     "die Sonne",
+     "der Mond",
+     "der Stern"
+    ],
+    2
+   ],
+   [
+    "cut/y03_4",
+    [
+     "das Geschenk",
+     "die Schleife",
+     "das Knallbonbon"
+    ],
+    2
+   ],
+   [
+    "cut/y03_5",
+    [
+     "die Becher",
+     "die Glocken",
+     "die Trommeln"
+    ],
+    1
+   ],
+   [
+    "cut/y03_6",
+    [
+     "die Fackel",
+     "die Kerze",
+     "die Laterne"
+    ],
+    1
+   ],
+   [
+    "cut/y03_7",
+    [
+     "das Flugzeug",
+     "der Stift",
+     "die Rakete"
+    ],
+    2
+   ]
+  ]
+ }
+}

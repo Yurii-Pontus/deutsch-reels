@@ -1,0 +1,169 @@
+{
+ "title": "quiz_101",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Winterspaß! Wie viele Wörter weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Schneeflocke."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Christbaumkugel."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Weihnachtsstrumpf."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Lebkuchenmann."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Schlitten."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Schlittschuhe."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Wunderkerze."
+  }
+ ],
+ "meta": {
+  "theme": "Winterspaß",
+  "items": [
+   [
+    "cut/y06_1",
+    [
+     "die Schneeflocke",
+     "die Blume",
+     "der Stern"
+    ],
+    0
+   ],
+   [
+    "cut/y06_2",
+    [
+     "die Murmel",
+     "der Ball",
+     "die Christbaumkugel"
+    ],
+    2
+   ],
+   [
+    "cut/y06_3",
+    [
+     "der Stiefel",
+     "der Handschuh",
+     "der Weihnachtsstrumpf"
+    ],
+    2
+   ],
+   [
+    "cut/y06_4",
+    [
+     "der Keks",
+     "die Puppe",
+     "der Lebkuchenmann"
+    ],
+    2
+   ],
+   [
+    "cut/y06_5",
+    [
+     "der Schlitten",
+     "das Skateboard",
+     "die Bank"
+    ],
+    0
+   ],
+   [
+    "cut/y06_6",
+    [
+     "die Skier",
+     "die Schlittschuhe",
+     "die Stiefel"
+    ],
+    1
+   ],
+   [
+    "cut/y06_7",
+    [
+     "das Streichholz",
+     "die Kerze",
+     "die Wunderkerze"
+    ],
+    2
+   ]
+  ]
+ }
+}

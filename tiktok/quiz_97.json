@@ -1,0 +1,169 @@
+{
+ "title": "quiz_97",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Weihnachten und Silvester! Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Weihnachtsbaum."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Geschenk."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Weihnachtsmütze."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Schneemann."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Christbaumkugel."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Sektglas."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Uhr."
+  }
+ ],
+ "meta": {
+  "theme": "Silvester",
+  "items": [
+   [
+    "cut/y02_1",
+    [
+     "die Palme",
+     "der Busch",
+     "der Weihnachtsbaum"
+    ],
+    2
+   ],
+   [
+    "cut/y02_2",
+    [
+     "das Geschenk",
+     "der Koffer",
+     "die Kiste"
+    ],
+    0
+   ],
+   [
+    "cut/y02_3",
+    [
+     "der Schal",
+     "die Weihnachtsmütze",
+     "der Hut"
+    ],
+    1
+   ],
+   [
+    "cut/y02_4",
+    [
+     "der Weihnachtsmann",
+     "der Schneemann",
+     "der Engel"
+    ],
+    1
+   ],
+   [
+    "cut/y02_5",
+    [
+     "die Christbaumkugel",
+     "der Ball",
+     "die Glocke"
+    ],
+    0
+   ],
+   [
+    "cut/y02_6",
+    [
+     "das Sektglas",
+     "die Tasse",
+     "die Flasche"
+    ],
+    0
+   ],
+   [
+    "cut/y02_7",
+    [
+     "die Uhr",
+     "der Kalender",
+     "der Wecker"
+    ],
+    0
+   ]
+  ]
+ }
+}

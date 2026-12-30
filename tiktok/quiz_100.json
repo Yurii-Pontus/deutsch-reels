@@ -1,0 +1,169 @@
+{
+ "title": "quiz_100",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Winterdeko! Sieben Dinge. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Lichterkette."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Handschuh."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Schneekugel."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Konfettikanone."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Kerze."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Tannenzweig."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kalender."
+  }
+ ],
+ "meta": {
+  "theme": "Winterdeko",
+  "items": [
+   [
+    "cut/y05_1",
+    [
+     "das Kabel",
+     "die Lichterkette",
+     "die Girlande"
+    ],
+    1
+   ],
+   [
+    "cut/y05_2",
+    [
+     "die Socke",
+     "der Handschuh",
+     "die Mütze"
+    ],
+    1
+   ],
+   [
+    "cut/y05_3",
+    [
+     "die Schneekugel",
+     "die Glaskugel",
+     "das Aquarium"
+    ],
+    0
+   ],
+   [
+    "cut/y05_4",
+    [
+     "die Eistüte",
+     "die Konfettikanone",
+     "die Tröte"
+    ],
+    1
+   ],
+   [
+    "cut/y05_5",
+    [
+     "das Geschenk",
+     "die Lampe",
+     "die Kerze"
+    ],
+    2
+   ],
+   [
+    "cut/y05_6",
+    [
+     "der Ast",
+     "das Blatt",
+     "der Tannenzweig"
+    ],
+    2
+   ],
+   [
+    "cut/y05_7",
+    [
+     "das Heft",
+     "der Kalender",
+     "die Uhr"
+    ],
+    1
+   ]
+  ]
+ }
+}

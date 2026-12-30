@@ -1,0 +1,169 @@
+{
+ "title": "quiz_99",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Weihnachtszeit! Wie viele Wörter weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Rentier."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Zuckerstange."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kranz."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Feuerwerk."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Schal."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kakao."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Glocke."
+  }
+ ],
+ "meta": {
+  "theme": "Weihnachten",
+  "items": [
+   [
+    "cut/y04_1",
+    [
+     "das Rentier",
+     "das Pferd",
+     "der Hirsch"
+    ],
+    0
+   ],
+   [
+    "cut/y04_2",
+    [
+     "die Zuckerstange",
+     "der Lutscher",
+     "der Stock"
+    ],
+    0
+   ],
+   [
+    "cut/y04_3",
+    [
+     "das Nest",
+     "der Kranz",
+     "der Ring"
+    ],
+    1
+   ],
+   [
+    "cut/y04_4",
+    [
+     "das Feuerwerk",
+     "die Blume",
+     "der Regenbogen"
+    ],
+    0
+   ],
+   [
+    "cut/y04_5",
+    [
+     "die Mütze",
+     "der Schal",
+     "der Handschuh"
+    ],
+    1
+   ],
+   [
+    "cut/y04_6",
+    [
+     "der Kakao",
+     "der Tee",
+     "der Kaffee"
+    ],
+    0
+   ],
+   [
+    "cut/y04_7",
+    [
+     "die Glocke",
+     "die Klingel",
+     "die Uhr"
+    ],
+    0
+   ]
+  ]
+ }
+}
