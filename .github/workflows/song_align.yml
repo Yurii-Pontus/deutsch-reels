@@ -1,0 +1,35 @@
+name: Разметка песни (слова по времени)
+on:
+  push:
+    paths: ['tiktok/songs/*.mp3', 'tiktok/songs/*.m4a', 'tiktok/songs/*.wav']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  align:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.11' }
+      - run: pip install -q faster-whisper==1.0.3 requests
+      - name: Распознать слова с таймингами
+        run: |
+          python - <<'PY'
+          import glob, json, os
+          from faster_whisper import WhisperModel
+          m = WhisperModel('medium', device='cpu', compute_type='int8')
+          for f in sorted(g for e in ('mp3', 'm4a', 'wav') for g in glob.glob('tiktok/songs/*.' + e)):
+              if f.endswith('.json'): continue
+              out = os.path.splitext(f)[0] + '.words.json'
+              if os.path.exists(out): continue
+              segs, _ = m.transcribe(f, language='de', word_timestamps=True, vad_filter=False, beam_size=5,
+                                     initial_prompt=open(os.path.splitext(f)[0] + '.txt').read() if os.path.exists(os.path.splitext(f)[0] + '.txt') else None)
+              words = [{'w': w.word.strip(), 's': round(w.start, 2), 'e': round(w.end, 2)} for s in segs for w in (s.words or [])]
+              json.dump(words, open(out, 'w'), ensure_ascii=False, indent=0)
+              print(f, len(words), 'слов')
+          PY
+      - name: Сохранить
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add tiktok/songs/*.words.json && git commit -m "Разметка песни [skip ci]" && git pull --rebase && git push || echo "нечего сохранять"
