@@ -1,0 +1,169 @@
+{
+ "title": "quiz_106",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Was trinkst du gern? Sieben Getränke. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Wasser."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Orangensaft."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Apfelsaft."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Tee."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kaffee."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Milch."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kakao."
+  }
+ ],
+ "meta": {
+  "theme": "Getränke",
+  "items": [
+   [
+    "cut/z05_1",
+    [
+     "das Wasser",
+     "die Limonade",
+     "das Eis"
+    ],
+    0
+   ],
+   [
+    "cut/z05_2",
+    [
+     "der Orangensaft",
+     "die Limonade",
+     "der Apfelsaft"
+    ],
+    0
+   ],
+   [
+    "cut/z05_3",
+    [
+     "der Apfelsaft",
+     "das Bier",
+     "der Tee"
+    ],
+    0
+   ],
+   [
+    "cut/z05_4",
+    [
+     "der Tee",
+     "der Kaffee",
+     "die Suppe"
+    ],
+    0
+   ],
+   [
+    "cut/z05_5",
+    [
+     "der Kakao",
+     "der Kaffee",
+     "der Tee"
+    ],
+    1
+   ],
+   [
+    "cut/z05_6",
+    [
+     "die Sahne",
+     "die Milch",
+     "der Joghurt"
+    ],
+    1
+   ],
+   [
+    "cut/z05_7",
+    [
+     "der Kaffee",
+     "der Kakao",
+     "das Eis"
+    ],
+    1
+   ]
+  ]
+ }
+}

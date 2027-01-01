@@ -1,0 +1,169 @@
+{
+ "title": "quiz_103",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "In meinem Zimmer! Sieben Dinge. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Bett."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Lampe."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Schrank."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Sessel."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Pflanze."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Buch."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Laptop."
+  }
+ ],
+ "meta": {
+  "theme": "Zimmer",
+  "items": [
+   [
+    "cut/z02_1",
+    [
+     "der Tisch",
+     "das Bett",
+     "das Sofa"
+    ],
+    1
+   ],
+   [
+    "cut/z02_2",
+    [
+     "die Kerze",
+     "die Lampe",
+     "die Vase"
+    ],
+    1
+   ],
+   [
+    "cut/z02_3",
+    [
+     "das Regal",
+     "die Tür",
+     "der Schrank"
+    ],
+    2
+   ],
+   [
+    "cut/z02_4",
+    [
+     "der Stuhl",
+     "der Sessel",
+     "das Kissen"
+    ],
+    1
+   ],
+   [
+    "cut/z02_5",
+    [
+     "die Pflanze",
+     "die Blume",
+     "der Baum"
+    ],
+    0
+   ],
+   [
+    "cut/z02_6",
+    [
+     "das Heft",
+     "das Buch",
+     "die Zeitung"
+    ],
+    1
+   ],
+   [
+    "cut/z02_7",
+    [
+     "der Fernseher",
+     "der Laptop",
+     "das Handy"
+    ],
+    1
+   ]
+  ]
+ }
+}

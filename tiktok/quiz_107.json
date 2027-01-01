@@ -1,0 +1,169 @@
+{
+ "title": "quiz_107",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Wie spät ist es? Teil drei. Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Zwanzig vor acht."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Viertel vor zehn."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Zehn nach vier."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Zwanzig nach acht."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Viertel nach zehn."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Zehn vor drei."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Fünf nach sechs."
+  }
+ ],
+ "meta": {
+  "theme": "Uhrzeit 3",
+  "items": [
+   [
+    "cut/z06_1",
+    [
+     "zwanzig nach acht",
+     "zwanzig vor acht",
+     "acht nach sieben"
+    ],
+    1
+   ],
+   [
+    "cut/z06_2",
+    [
+     "Viertel vor zehn",
+     "Viertel nach neun",
+     "Viertel vor neun"
+    ],
+    0
+   ],
+   [
+    "cut/z06_3",
+    [
+     "zehn vor vier",
+     "zehn nach vier",
+     "zwei nach vier"
+    ],
+    1
+   ],
+   [
+    "cut/z06_4",
+    [
+     "vier nach acht",
+     "zwanzig nach acht",
+     "zwanzig vor acht"
+    ],
+    1
+   ],
+   [
+    "cut/z06_5",
+    [
+     "drei nach zehn",
+     "Viertel nach zehn",
+     "Viertel vor zehn"
+    ],
+    1
+   ],
+   [
+    "cut/z06_6",
+    [
+     "zehn vor zwei",
+     "zehn vor drei",
+     "zehn nach drei"
+    ],
+    1
+   ],
+   [
+    "cut/z06_7",
+    [
+     "fünf nach sechs",
+     "fünf vor sechs",
+     "eins nach sechs"
+    ],
+    0
+   ]
+  ]
+ }
+}

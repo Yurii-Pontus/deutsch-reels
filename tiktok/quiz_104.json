@@ -1,0 +1,169 @@
+{
+ "title": "quiz_104",
+ "lines": [
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Was essen wir heute? Wie viele weißt du?"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Burger."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Pizza."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Die Spaghetti."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Salat."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Hähnchen."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Das Sushi."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.5,
+    "similarity_boost": 0.8,
+    "style": 0.35,
+    "use_speaker_boost": true,
+    "speed": 0.95
+   },
+   "text": "Der Kuchen."
+  }
+ ],
+ "meta": {
+  "theme": "Essen",
+  "items": [
+   [
+    "cut/z03_1",
+    [
+     "der Burger",
+     "das Sandwich",
+     "das Brot"
+    ],
+    0
+   ],
+   [
+    "cut/z03_2",
+    [
+     "die Pizza",
+     "der Kuchen",
+     "die Torte"
+    ],
+    0
+   ],
+   [
+    "cut/z03_3",
+    [
+     "die Suppe",
+     "die Spaghetti",
+     "der Reis"
+    ],
+    1
+   ],
+   [
+    "cut/z03_4",
+    [
+     "das Gemüse",
+     "die Suppe",
+     "der Salat"
+    ],
+    2
+   ],
+   [
+    "cut/z03_5",
+    [
+     "das Hähnchen",
+     "der Fisch",
+     "die Ente"
+    ],
+    0
+   ],
+   [
+    "cut/z03_6",
+    [
+     "der Fisch",
+     "das Sushi",
+     "der Reis"
+    ],
+    1
+   ],
+   [
+    "cut/z03_7",
+    [
+     "der Kuchen",
+     "das Brot",
+     "der Keks"
+    ],
+    0
+   ]
+  ]
+ }
+}
