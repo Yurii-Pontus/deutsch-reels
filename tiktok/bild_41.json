@@ -1,0 +1,152 @@
+{
+ "title": "bild_41",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich eine Familie: einen Vater, eine Mutter und eine Tochter."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Das Mädchen hat lange Zöpfe und trägt ein rosa T-Shirt."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Mutter trägt ein Sommerkleid mit Blumen und hat eine Sonnenbrille auf dem Kopf."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich glaube, es ist Sommer, und die Familie isst im Garten zu Mittag."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Tisch gibt es gegrilltes Fleisch, Salat, Erdbeeren, Brot und Limonade."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Im Hintergrund steht ein Grill, und auf einem Stuhl schläft eine Katze."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Im Sommer grillen wir auch oft im Garten."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich finde, zusammen draußen zu essen macht sehr viel Spaß."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/c043f828-image.png",
+  "title": "Mittagessen im Garten",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Blumen",
+   "Brot",
+   "Erdbeeren",
+   "Familie",
+   "Fleisch",
+   "Garten",
+   "Grill",
+   "Hintergrund",
+   "Katze",
+   "Kopf",
+   "Limonade",
+   "Mittag",
+   "Mutter",
+   "Mädchen",
+   "Salat",
+   "Sommer",
+   "Sommerkleid",
+   "Sonnenbrille",
+   "Spaß",
+   "Stuhl",
+   "T-Shirt",
+   "Tisch",
+   "Tochter",
+   "Vater",
+   "Zöpfe"
+  ],
+  "verbs": [
+   "sehe",
+   "hat",
+   "trägt",
+   "glaube",
+   "ist",
+   "isst",
+   "gibt",
+   "steht",
+   "schläft",
+   "grillen",
+   "finde",
+   "essen",
+   "macht"
+  ]
+ }
+}

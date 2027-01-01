@@ -1,0 +1,151 @@
+{
+ "title": "bild_40",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich ein älteres Ehepaar, einen kleinen Jungen und einen Hund."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Großmutter hat graue Haare und trägt eine Brille und einen hellen Pullover."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Der Großvater trägt eine Mütze, ein kariertes Hemd und eine Weste."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Vermutlich ist es Frühling, denn die Bäume blühen und es gibt viele Tulpen."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Großeltern sitzen im Garten auf einer Bank und trinken Tee."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Der Junge fährt Fahrrad, und der Hund liegt ruhig im Gras."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Als Kind war ich in den Ferien oft bei meinen Großeltern."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Sie hatten auch einen Garten, und ich bin dort viel Fahrrad gefahren."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/17b7541d-image.png",
+  "title": "Bei den Großeltern im Garten",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Bank",
+   "Brille",
+   "Bäume",
+   "Ehepaar",
+   "Fahrrad",
+   "Ferien",
+   "Frühling",
+   "Garten",
+   "Gras",
+   "Großeltern",
+   "Großmutter",
+   "Großvater",
+   "Haare",
+   "Hemd",
+   "Hund",
+   "Junge",
+   "Jungen",
+   "Kind",
+   "Mütze",
+   "Pullover",
+   "Tee",
+   "Tulpen",
+   "Weste"
+  ],
+  "verbs": [
+   "sehe",
+   "hat",
+   "trägt",
+   "ist",
+   "blühen",
+   "gibt",
+   "sitzen",
+   "trinken",
+   "fährt",
+   "liegt",
+   "war",
+   "hatten",
+   "bin",
+   "gefahren"
+  ]
+ }
+}

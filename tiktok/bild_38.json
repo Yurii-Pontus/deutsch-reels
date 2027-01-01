@@ -1,0 +1,151 @@
+{
+ "title": "bild_38",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich eine Familie auf Fahrrädern: einen Vater, eine Mutter und einen Sohn."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Der Junge trägt ein gelbes T-Shirt, eine kurze Jeans und einen Helm."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Mutter hat ein rosa T-Shirt und eine schwarze Hose an."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Wahrscheinlich ist es Sommer, denn die Sonne scheint und die Bäume sind grün."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Familie macht eine Radtour auf einem Weg am Fluss."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Vorne liegen eine Picknickdecke, ein Korb mit Obst und eine Thermosflasche."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich fahre auch sehr gern Fahrrad."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Als Kind habe ich mit meinen Eltern oft Radtouren gemacht, und danach haben wir am Fluss gegessen."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/7a8d2b42-image.png",
+  "title": "Radtour am Fluss",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Bäume",
+   "Eltern",
+   "Fahrrad",
+   "Fahrrädern",
+   "Familie",
+   "Fluss",
+   "Helm",
+   "Hose",
+   "Jeans",
+   "Junge",
+   "Kind",
+   "Korb",
+   "Mutter",
+   "Obst",
+   "Picknickdecke",
+   "Radtour",
+   "Radtouren",
+   "Sohn",
+   "Sommer",
+   "Sonne",
+   "T-Shirt",
+   "Thermosflasche",
+   "Vater",
+   "Weg"
+  ],
+  "verbs": [
+   "sehe",
+   "trägt",
+   "hat",
+   "ist",
+   "scheint",
+   "sind",
+   "macht",
+   "liegen",
+   "fahre",
+   "habe",
+   "gemacht",
+   "haben",
+   "gegessen"
+  ]
+ }
+}

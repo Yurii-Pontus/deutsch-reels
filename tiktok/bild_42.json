@@ -1,0 +1,148 @@
+{
+ "title": "bild_42",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich eine Familie an einem Tisch: einen Vater, eine Mutter und einen Sohn."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Der Junge trägt einen gelben Kapuzenpullover und legt gerade ein Puzzleteil."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Mutter hat einen hellen Strickpullover an und schaut lächelnd zu."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Wahrscheinlich ist es Herbst, denn draußen regnet es und die Blätter sind gelb."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Familie bleibt zu Hause und macht zusammen ein Puzzle."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Tisch stehen Tassen, Kekse und eine Kerze, und eine Katze schläft."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Wenn es regnet, spiele ich auch gern zu Hause."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Als Kind habe ich mit meinem Vater oft Puzzles gemacht."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/14cd2e2a-image.png",
+  "title": "Puzzle an einem Regentag",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Blätter",
+   "Familie",
+   "Hause",
+   "Herbst",
+   "Junge",
+   "Kapuzenpullover",
+   "Katze",
+   "Kekse",
+   "Kerze",
+   "Kind",
+   "Mutter",
+   "Puzzle",
+   "Puzzles",
+   "Puzzleteil",
+   "Sohn",
+   "Strickpullover",
+   "Tassen",
+   "Tisch",
+   "Vater"
+  ],
+  "verbs": [
+   "sehe",
+   "trägt",
+   "legt",
+   "hat",
+   "schaut",
+   "ist",
+   "regnet",
+   "sind",
+   "bleibt",
+   "macht",
+   "stehen",
+   "schläft",
+   "spiele",
+   "habe",
+   "gemacht"
+  ]
+ }
+}

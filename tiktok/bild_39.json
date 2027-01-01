@@ -1,0 +1,147 @@
+{
+ "title": "bild_39",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich drei junge Leute in einem Café: zwei junge Männer und eine junge Frau."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Frau trägt einen hellen Mantel und einen karierten Schal."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Kopf hat sie eine Sonnenbrille."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich denke, es ist Herbst, denn die Blätter sind gelb und rot."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Freunde sitzen draußen auf einem Platz in der Altstadt, trinken Cappuccino und unterhalten sich."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ein junger Mann erzählt eine Geschichte, und die anderen hören lächelnd zu."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich treffe mich auch gern mit meinen Freunden im Café."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Am liebsten trinke ich einen Cappuccino und esse ein Stück Kuchen."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/95999e6f-image.png",
+  "title": "Im Café mit Freunden",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Altstadt",
+   "Blätter",
+   "Café",
+   "Cappuccino",
+   "Frau",
+   "Freunde",
+   "Freunden",
+   "Geschichte",
+   "Herbst",
+   "Kopf",
+   "Kuchen",
+   "Leute",
+   "Mann",
+   "Mantel",
+   "Männer",
+   "Platz",
+   "Schal",
+   "Sonnenbrille",
+   "Stück"
+  ],
+  "verbs": [
+   "sehe",
+   "trägt",
+   "hat",
+   "denke",
+   "ist",
+   "sind",
+   "sitzen",
+   "trinken",
+   "unterhalten",
+   "erzählt",
+   "hören",
+   "treffe",
+   "trinke",
+   "esse"
+  ]
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "title": "bild_37",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Auf dem Bild sehe ich eine Familie mit einem Hund: einen Vater, eine Mutter und einen kleinen Jungen."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Der Junge trägt eine gelbe Mütze, einen gelben Schal und eine blaue Winterjacke."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Die Mutter hat einen rosa Schal und hält einen Kaffeebecher in der Hand."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Ich glaube, die Familie geht im Winter in einem Park an einem Fluss spazieren."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Überall liegt Schnee, und auf dem Wasser schwimmen Enten."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Alle lachen und sehen sehr glücklich aus."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Als Kind bin ich im Winter auch oft mit meinen Eltern spazieren gegangen."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.3,
+    "use_speaker_boost": true,
+    "speed": 0.85
+   },
+   "text": "Heute gehe ich gern mit meiner Familie im Schnee spazieren."
+  }
+ ],
+ "meta": {
+  "src": "/mnt/user-data/uploads/68db9ede-image.png",
+  "title": "Winterspaziergang im Park",
+  "paras": [
+   0,
+   3,
+   6
+  ],
+  "nouns": [
+   "Eltern",
+   "Enten",
+   "Familie",
+   "Fluss",
+   "Hand",
+   "Hund",
+   "Junge",
+   "Jungen",
+   "Kaffeebecher",
+   "Kind",
+   "Mutter",
+   "Mütze",
+   "Park",
+   "Schal",
+   "Schnee",
+   "Vater",
+   "Wasser",
+   "Winter",
+   "Winterjacke"
+  ],
+  "verbs": [
+   "sehe",
+   "trägt",
+   "hat",
+   "hält",
+   "glaube",
+   "geht",
+   "liegt",
+   "schwimmen",
+   "lachen",
+   "sehen",
+   "bin",
+   "gegangen",
+   "gehe"
+  ]
+ }
+}
