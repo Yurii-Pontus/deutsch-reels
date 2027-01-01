@@ -1,0 +1,149 @@
+{
+ "title": "gram_nebensatz2",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Nebensatz, Teil zwei: Das Verb steht am Ende."
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ein Nebensatz beginnt mit einer Konjunktion, und das konjugierte Verb steht ganz am Ende."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Formel: Konjunktion, dann der Rest, und das Verb am Ende."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die wichtigsten Konjunktionen: weil, dass, wenn, ob, obwohl und während."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich bleibe zu Hause, weil es heute regnet."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Ich hoffe, dass du morgen kommst."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Wenn es regnet, bleibe ich zu Hause."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Obwohl es kalt ist, gehen wir spazieren."
+  },
+  {
+   "id": "s08",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Während ich koche, hörst du Musik."
+  },
+  {
+   "id": "s09",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Merke: Im Nebensatz steht das Verb immer am Ende. Im Hauptsatz steht es auf Position zwei."
+  },
+  {
+   "id": "s10",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Achtung! Nicht: weil regnet es. Richtig: weil es regnet."
+  },
+  {
+   "id": "s11",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Speichere dieses Video, damit du es nicht vergisst!"
+  }
+ ]
+}

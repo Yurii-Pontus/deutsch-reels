@@ -1,0 +1,149 @@
+{
+ "title": "gram_katze",
+ "lines": [
+  {
+   "id": "s00",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Wechselpräpositionen. Wo ist die Katze?"
+  },
+  {
+   "id": "s01",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist vor der Box."
+  },
+  {
+   "id": "s02",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist hinter der Box."
+  },
+  {
+   "id": "s03",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist in der Box."
+  },
+  {
+   "id": "s04",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist auf der Box."
+  },
+  {
+   "id": "s05",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist unter der Box."
+  },
+  {
+   "id": "s06",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist neben der Box."
+  },
+  {
+   "id": "s07",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist zwischen den Boxen."
+  },
+  {
+   "id": "s08",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist über der Box."
+  },
+  {
+   "id": "s09",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Die Katze ist an der Box."
+  },
+  {
+   "id": "s10",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Tipp: Wo? Dativ: Die Katze ist auf der Box. Wohin? Akkusativ: Die Katze springt auf die Box."
+  },
+  {
+   "id": "s11",
+   "role": "W",
+   "settings": {
+    "stability": 0.6,
+    "similarity_boost": 0.8,
+    "style": 0.25,
+    "use_speaker_boost": true,
+    "speed": 0.9
+   },
+   "text": "Speichern und wiederholen!"
+  }
+ ]
+}
