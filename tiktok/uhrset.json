@@ -1,0 +1,593 @@
+{
+ "title": "uhrset",
+ "lines": [
+  {
+   "id": "t_0115",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach eins."
+  },
+  {
+   "id": "t_0130",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist halb zwei."
+  },
+  {
+   "id": "t_0150",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn vor zwei."
+  },
+  {
+   "id": "t_0205",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach zwei."
+  },
+  {
+   "id": "t_0215",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach zwei."
+  },
+  {
+   "id": "t_0220",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach zwei."
+  },
+  {
+   "id": "t_0230",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist halb drei."
+  },
+  {
+   "id": "t_0320",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach drei."
+  },
+  {
+   "id": "t_0335",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach halb vier."
+  },
+  {
+   "id": "t_0340",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig vor vier."
+  },
+  {
+   "id": "t_0345",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel vor vier."
+  },
+  {
+   "id": "t_0355",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor vier."
+  },
+  {
+   "id": "t_0400",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist vier Uhr."
+  },
+  {
+   "id": "t_0415",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach vier."
+  },
+  {
+   "id": "t_0420",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach vier."
+  },
+  {
+   "id": "t_0440",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig vor fünf."
+  },
+  {
+   "id": "t_0445",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel vor fünf."
+  },
+  {
+   "id": "t_0505",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach fünf."
+  },
+  {
+   "id": "t_0510",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn nach fünf."
+  },
+  {
+   "id": "t_0515",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach fünf."
+  },
+  {
+   "id": "t_0530",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist halb sechs."
+  },
+  {
+   "id": "t_0550",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn vor sechs."
+  },
+  {
+   "id": "t_0600",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist sechs Uhr."
+  },
+  {
+   "id": "t_0605",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach sechs."
+  },
+  {
+   "id": "t_0625",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor halb sieben."
+  },
+  {
+   "id": "t_0630",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist halb sieben."
+  },
+  {
+   "id": "t_0655",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor sieben."
+  },
+  {
+   "id": "t_0700",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist sieben Uhr."
+  },
+  {
+   "id": "t_0710",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn nach sieben."
+  },
+  {
+   "id": "t_0745",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel vor acht."
+  },
+  {
+   "id": "t_0755",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor acht."
+  },
+  {
+   "id": "t_0805",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach acht."
+  },
+  {
+   "id": "t_0810",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn nach acht."
+  },
+  {
+   "id": "t_0835",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach halb neun."
+  },
+  {
+   "id": "t_0840",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig vor neun."
+  },
+  {
+   "id": "t_0915",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach neun."
+  },
+  {
+   "id": "t_0920",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach neun."
+  },
+  {
+   "id": "t_0950",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn vor zehn."
+  },
+  {
+   "id": "t_0955",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor zehn."
+  },
+  {
+   "id": "t_1020",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach zehn."
+  },
+  {
+   "id": "t_1025",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor halb elf."
+  },
+  {
+   "id": "t_1035",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach halb elf."
+  },
+  {
+   "id": "t_1105",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach elf."
+  },
+  {
+   "id": "t_1120",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach elf."
+  },
+  {
+   "id": "t_1140",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig vor zwölf."
+  },
+  {
+   "id": "t_1155",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor zwölf."
+  },
+  {
+   "id": "t_1200",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwölf Uhr."
+  },
+  {
+   "id": "t_1235",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach halb eins."
+  },
+  {
+   "id": "t_1250",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn vor eins."
+  }
+ ]
+}
