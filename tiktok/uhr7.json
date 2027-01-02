@@ -1,0 +1,125 @@
+{
+ "title": "uhr7",
+ "lines": [
+  {
+   "id": "q",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Wie spät ist es?"
+  },
+  {
+   "id": "intro",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Wie spät ist es? Sieben Uhren. Rate mit!"
+  },
+  {
+   "id": "a1",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel vor sieben."
+  },
+  {
+   "id": "a2",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zehn vor acht."
+  },
+  {
+   "id": "a3",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf vor halb drei."
+  },
+  {
+   "id": "a4",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist fünf nach zwölf."
+  },
+  {
+   "id": "a5",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist halb zwölf."
+  },
+  {
+   "id": "a6",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist Viertel nach vier."
+  },
+  {
+   "id": "a7",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Es ist zwanzig nach neun."
+  },
+  {
+   "id": "outro",
+   "role": "W",
+   "settings": {
+    "stability": 0.45,
+    "similarity_boost": 0.8,
+    "style": 0.5,
+    "use_speaker_boost": true,
+    "speed": 0.88
+   },
+   "text": "Wie viele hast du richtig? Schreib es in die Kommentare!"
+  }
+ ]
+}
